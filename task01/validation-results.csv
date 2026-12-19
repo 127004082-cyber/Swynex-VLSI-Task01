@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,validation-log.txt: T01
+T02,Missing or empty input,MISSING_INPUT,MISSING_INPUT,PASS,validation-log.txt: T02
+T03,Constraint violation,CONSTRAINT_VIOLATION,CONSTRAINT_VIOLATION,PASS,validation-log.txt: T03
